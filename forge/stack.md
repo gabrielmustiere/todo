@@ -47,7 +47,7 @@ Monolithe Symfony rendu côté serveur (Twig + Turbo/Stimulus), en PHP 8.5, avec
 
 ## Ops / Infrastructure
 
-- **Conteneurisation** : Docker, utilisé **uniquement en dev** pour Mailpit (`axllent/mailpit:latest`, SMTP `127.0.0.1:1027`, UI `127.0.0.1:8027`) (`compose.yaml`). L'application elle-même n'est pas conteneurisée.
+- **Conteneurisation** : Docker, utilisé **uniquement en dev** pour Mailpit (`axllent/mailpit:latest`, SMTP `127.0.0.1:1038`, UI `127.0.0.1:8038`) (`compose.yaml`). L'application elle-même n'est pas conteneurisée.
 - **Orchestration / IaC** : aucune
 - **Serveur d'application** : Symfony CLI avec proxy HTTPS `*.wip`, domaine `todo.wip` (`.symfony.local.yaml`)
 - **Hébergement de production** : aucun, usage local uniquement — _source : déclaratif utilisateur (2026-11-19)_

@@ -73,7 +73,7 @@ Toutes les opérations courantes passent par `make`. Lancez `make help` pour la 
 ## Accès aux services
 
 - **Application** : https://todo.wip
-- **Mailpit (UI web)** : http://localhost:8027
+- **Mailpit (UI web)** : http://localhost:8038
 - **Base SQLite (dev)** : `var/data.db` — accessible via `sqlite3 var/data.db`
 - **Base SQLite (test)** : `var/data_test.db`
 
